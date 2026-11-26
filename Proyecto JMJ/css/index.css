@@ -1,4 +1,60 @@
-#breveIntroduccion h2 a {
+body {
+    box-sizing: border-box;
+}
+
+
+
+header {
+    border: solid black 3px;
+    margin: 1.5%;
+    padding: 10px;
+    border-radius: 40px;
+    text-align: center;
+    display: block;
+}
+
+#logoInicio {
+    width: 60%;
+    max-width: 750px;
+    min-width: 220px;
+    margin: 0 auto;
+
+}
+
+.logoRespnsivo {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.indice {
+    text-decoration-style: none;
+    list-style-type: none;
+    padding: 0;
+    color: black;
+}
+
+.criaturas {
+    color: darkblue;
+}
+
+#vistaInfo{
+    border: solid black 3px;
+    margin: 1.5%;
+    padding: 10px;
+    border-radius: 40px;
+}
+h2,h3{
+    text-align: center;
+}
+h3{
+    color: crimson;
+}
+p{
+    text-align: justify;
+}
+
+#breveIntroduccion h2 a, #nuevoVersio h2 a {
     text-align: center;
     text-decoration: none;
     color: black;
