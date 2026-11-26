@@ -52,6 +52,8 @@ h3{
 }
 p{
     text-align: justify;
+    padding-right: 20px;
+    padding-left: 20px;
 }
 
 #breveIntroduccion h2 a, #nuevoVersio h2 a {
