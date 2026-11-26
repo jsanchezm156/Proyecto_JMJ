@@ -2,6 +2,8 @@ body {
     box-sizing: border-box;
 }
 
+
+
 header {
     border: solid black 3px;
     margin: 1.5%;
@@ -25,15 +27,17 @@ header {
     display: block;
 }
 
-.indice {
-    text-decoration-style: none;
+.indice{
     list-style-type: none;
     padding: 0;
-    color: black;
+}
+.indice a{
+    text-decoration: none;
+    color: darkblue;
 }
 
-.criaturas {
-    color: darkblue;
+.criaturas a{
+    color: crimson;
 }
 
 #vistaInfo{
@@ -42,8 +46,16 @@ header {
     padding: 10px;
     border-radius: 40px;
 }
+#breveIntroduccion h2 a, #nuevoVersio h2 a {
+    text-align: center;
+    text-decoration: none;
+    color: darkblue;
+}
 h2,h3{
     text-align: center;
+}
+h2{
+    color: darkblue;
 }
 h3{
     color: crimson;
@@ -52,10 +64,4 @@ p{
     text-align: justify;
     padding-right: 20px;
     padding-left: 20px;
-}
-
-#breveIntroduccion h2 a, #nuevoVersio h2 a {
-    text-align: center;
-    text-decoration: none;
-    color: black;
 }
