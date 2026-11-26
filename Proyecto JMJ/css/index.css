@@ -39,7 +39,7 @@ header {
 }
 
 .criaturas a{
-    color: crimson;
+    color: yellow;
 }
 
 #vistaInfo{
@@ -61,7 +61,7 @@ h2{
     color: darkblue;
 }
 h3{
-    color: crimson;
+    color: yellow;
 }
 p{
     text-align: justify;
