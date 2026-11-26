@@ -1,10 +1,10 @@
+/*Ajustes generales*/
 body {
     box-sizing: border-box;
     background-image:url(../img/fondo.png);
+    color: white;
 }
-
-
-
+/*Cabecera*/
 header {
     background-color: green;
     border: solid black 3px;
@@ -14,7 +14,6 @@ header {
     text-align: center;
     display: block;
 }
-
 #logoInicio {
     width: 60%;
     max-width: 750px;
@@ -22,13 +21,11 @@ header {
     margin: 0 auto;
 
 }
-
 .logoRespnsivo {
     width: 100%;
     height: auto;
     display: block;
 }
-
 .indice{
     list-style-type: none;
     padding: 0;
@@ -37,11 +34,10 @@ header {
     text-decoration: none;
     color: darkblue;
 }
-
 .criaturas a{
     color: yellow;
 }
-
+/*Seccion principal*/
 #vistaInfo{
     background-color: green;
     border: solid black 3px;
@@ -67,5 +63,18 @@ p{
     text-align: justify;
     padding-right: 20px;
     padding-left: 20px;
+}
+/*Pie de pagiana del proyecto*/
+footer{
+    background-color: green;
+    border: solid black 3px;
+    margin: 1.5%;
+    padding: 10px;
+    border-radius: 40px;
+    display: block;
+}
+footer #creadores li{
+    text-decoration: none;
+    text-align: justify;
 }
 
