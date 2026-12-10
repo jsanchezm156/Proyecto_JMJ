@@ -1,0 +1,79 @@
+/*Ajustes generales*/
+body {
+    box-sizing: border-box;
+    background-image:url(../img/fondo.png);
+    color: white;
+}
+/*Cabecera*/
+header {
+    background-color: green;
+    border: solid black 3px;
+    margin: 1.5%;
+    padding: 10px;
+    border-radius: 40px;
+    text-align: center;
+    display: block;
+}
+#logoInicio {
+    width: 60%;
+    max-width: 750px;
+    min-width: 220px;
+    margin: 0 auto;
+
+}
+.logoRespnsivo {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.indice{
+    list-style-type: none;
+    padding: 0;
+}
+.indice a{
+    text-decoration: none;
+    color: darkblue;
+}
+.criaturas a{
+    color: yellow;
+}
+section{
+    background-color: green;
+    border: solid black 3px;
+    margin: 1.5%;
+    padding: 10px;
+    border-radius: 40px;
+}
+/*Sección*/
+
+
+
+/*cabeceras de partes*/
+h2, h3{
+    text-align: center;
+}
+h2{
+    color: darkblue;
+}
+h3{
+    color: yellow;
+}
+/*solo cuadros de texto*/
+p{
+    text-align: justify;
+    padding-right: 20px;
+    padding-left: 20px;
+}
+/*Pie de pagina*/
+footer{
+    background-color: green;
+    border: solid black 3px;
+    margin: 1.5%;
+    padding: 10px;
+    border-radius: 40px;
+    display: block;
+}
+footer #creadores li{
+    text-decoration: none;
+    text-align: justify;
+}
