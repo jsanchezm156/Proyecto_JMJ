@@ -14,8 +14,6 @@ body {
     text-align: justify;
 }
 
-
-
 /*Cabecera*/
 .container {
     display: flex;
@@ -28,14 +26,12 @@ body {
     border: 9px solid #00AA00;
     border-radius: 8px;
     padding: 35px;
+    background-color: #1e1e1e;
 }
 ul, li, .minecraft-btn{
     list-style-type: none;
     overflow: hidden;
-    
 }
-
-
 
 .minecraft-btn {
     padding: 8px 16px;
@@ -69,6 +65,14 @@ ul, li, .minecraft-btn{
 
 .princi{
     padding: 0px ;
+}
+
+.header{
+    border: 9px solid #00AA00;
+    background-color: #1e1e1e;
+    padding: 8px 8px 8px 8px;
+    position: absolute;
+    right: 0%;
 }
 
 section {
