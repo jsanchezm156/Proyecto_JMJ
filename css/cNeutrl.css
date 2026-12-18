@@ -71,7 +71,7 @@ ul, li, .minecraft-btn{
 .header{
     border: 9px solid #00AA00;
     background-color: #1e1e1e;
-    padding: 8px 8px 8px 8px;
+    padding: 16px;
     position: absolute;
     right: 0%;
 }
