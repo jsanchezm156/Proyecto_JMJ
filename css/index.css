@@ -77,14 +77,7 @@ ul, li, .minecraft-btn{
 }
 
 /*Sección*/
-#infoDescripcion {
-    background-color: rgb(1, 58, 1);
-    border: solid black 3px;
-    margin: 1.5%;
-    padding: 10px;
-    border-radius: 40px;
-    text-align: justify;
-}
+
 
 /*cabeceras de partes*/
 #vistaInfo{
