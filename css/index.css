@@ -87,6 +87,19 @@ ul, li, .minecraft-btn{
 }
 
 /*cabeceras de partes*/
+#vistaInfo{
+    background-color: green;
+    border: solid black 3px;
+    margin: 1.5%;
+    padding: 10px;
+    border-radius: 40px;
+}
+#breveIntroduccion h2 a, #nuevoVersio h2 a {
+    text-align: center;
+    text-decoration: none;
+    color: darkblue;
+}
+
 h2, h3 {
     text-align: justify;
     padding-left: 20px;
