@@ -28,6 +28,7 @@ body {
     padding: 35px;
     background-color: #1e1e1e;
 }
+
 ul, li, .minecraft-btn{
     list-style-type: none;
     overflow: hidden;
@@ -90,8 +91,7 @@ section {
 
 
 /*cabeceras de partes*/
-h2,
-h3 {
+h2, h3 {
     text-align: justify;
     padding-left: 20px;
 }
