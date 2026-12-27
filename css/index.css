@@ -125,13 +125,22 @@ p {
 
 /*Cuadros de imagen*/
 
-.cuadroImagen{
+.cuadroImagen {
     display: flex;
     float: right;
     border-radius: 10px;
     border: 3px solid black;
     margin-right: 18px;
     margin-left: 10px;
+    transition: transform 1s ease;
+}
+
+#imagenrotate {
+    transition: transform 0.4s ease;
+}
+
+#imagenrotate:active {
+    transform: translateX(-150%) scale(2.5);
 }
 
 
