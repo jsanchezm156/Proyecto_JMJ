@@ -3,163 +3,108 @@
 
 <head>
     <meta charset="UTF-8">
-    <title>Historia Minecraft</title>
-    <link rel="stylesheet" href="/Proyecto JMJ/css/index.css">
-    <style>
-        @font-face {
-            font-family: 'Minecraft';
-            src: url('https://cdn.jsdelivr.net/gh/aditkumar08/minecraft-font/Minecraft-Regular.woff2') format('woff2');
-            font-weight: normal;
-            font-style: normal;
-        }
-
-        body {
-            font-family: 'Minecraft', monospace;
-            background-color: #171515;
-            color: #ffffff;
-            padding: 2rem;
-        }
-
-        .texto-mc {
-            font-size: 32px;
-            text-shadow: 3px 3px 0px #3f3f3f;
-        }
-
-        .container {
-            display: flex;
-            overflow: auto;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        #cabeceraInicio {
-            border: 9px solid #00AA00;
-            border-radius: 8px;
-            padding: 35px;
-        }
-
-        .minecraft-btn {
-            padding: 8px 16px;
-            background-color: #727272;
-            color: white;
-            font-family: 'Minecraft';
-            font-size: 16px;
-            text-align: center;
-            cursor: pointer;
-            border-style: solid;
-            border-width: 2px 2px 4px 2px;
-            border-color: #AAA #565656 #565656 #AAA;
-            outline: 2px solid #000;
-            text-shadow: 2px 2px #3F3F3F;
-            display: inline-block;
-            width: auto;
-            white-space: nowrap;
-            margin-bottom: 5px;
-        }
-
-        .minecraft-btn:hover {
-            background-color: #6B78B4;
-            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://w3.org' width='16' height='16'%3E%3Crect width='4' height='4' fill='%2355629c'/%3E%3Crect x='8' y='4' width='4' height='4' fill='%23808ed1'/%3E%3Crect x='4' y='12' width='4' height='4' fill='%234f5b91'/%3E%3Crect x='12' y='8' width='4' height='4' fill='%237986c7'/%3E%3C/svg%3E");
-            border-color: #BDC6FF #59639A #59639A #BDC6FF;
-            color: #FFFFA0;
-        }
-
-        .minecraft-btn:active {
-            border-width: 4px 2px 2px 2px;
-        } 
-        
-        h2 {
-            color: #00AA00;
-        }
-
-        h3 {
-            color: #00AA00;
-        }
-
-        a {
-            color: aqua;
-        }
-    </style>
+    <title>Wiki Minecraft</title>
+    <link rel="stylesheet" href="css/historia.css">
 </head>
 
 <body>
     <div class="container">
         <div id="cabeceraInicio">
             <nav id="indiceInicio">
-                <ul>
+                <ul class="princi">
                     <li><a href="index.html" class="minecraft-btn">Página Principal</a></li>
                     <li><a href="versiones.html" class="minecraft-btn">Versiones</a></li>
+                    <li><a href="historia.html" class="minecraft-btn">Historia</a></li>
                     <li><a href="objetos.html" class="minecraft-btn">Objetos</a></li>
                     <li><a href="criaturas.html" class="minecraft-btn">Criaturas</a></li>
-                    <ul>
+                    <ul class="criaturas">
                         <li><a href="hostiles.html" class="minecraft-btn">Hostiles</a></li>
-                        <li><a href="neutrales.html" class="minecraft-btn">Neutrales</a></li>
+                        <li><a href="neutrales.html" class="minecraft-btn">Neutrales y Pasivas</a></li>
                     </ul>
                     <li><a href="mesas.html" class="minecraft-btn">Mesas de Trabajo</a></li>
                 </ul>
             </nav>
         </div>
         <div class="header">
-            <img src="./img/Minecraft-creeper-face.jpg" width="350" height="350" alt="Creeper">
+            <img src="./img/Minecraft-creeper-face.jpg" width="300" height="300" alt="Creeper" class="creeper">
         </div>
     </div>
-    <main>
-        <h2>Historia de Minecraft</h2>
-
-        <p>
-        Minecraft es un videojuego de mundo abierto de construcción, exploración y supervivencia de tipo sandbox creado por el programador
-        sueco Markus "Notch" Persson. Hoy es el segundo videojuego más vendido de la historia, tan solo por detrás de Tetris, con más de 300 millones de copias vendidas.
-        </p>
-
+    <main id="cajaPrincipal">
         <section>
-        <h3>Orígenes y desarrollo inicial (2009-2010)</h3>
-        <p>
-            <strong>Minecraft</strong> nació en 2009 de la mano de <i>Markus Persson</i>, más conocido como <i>«Notch»</i> un programador sueco que se inspiró en videojuegos como <strong>Infiniminer, Dwarf Fortress y Dungeon Keeper</strong>. El proyecto recibió inicialmente los nombres de <strong>"Cave Game" y "Minecraft: Order of the Stone"</strong>, hasta quedarse finalmente con <strong>Minecraft</strong>. El 17 de mayo de 2009 publicó su primera versión pública, escrita en Java y desarrollada en apenas seis días. Esta primera etapa, conocida como "Classic", permitía <i>colocar y destruir bloques</i> en un mundo pequeño. Durante los meses siguientes, el juego fue incorporando nuevas funciones, como <i>el agua, la lava, la iluminación dinámica y las primeras pruebas multijugador</i>. El 23 de diciembre de 2009 comenzó la fase "Indev" (In Development), que introdujo el <i>modo supervivencia</i>, y el 27 de febrero de 2010 llegó "Infdev" (Infinite Development), que permitió <i>generar mundos infinitos de forma procedural.</i> El 30 de junio de 2010 <strong>Minecraft</strong> entró en fase alfa y comenzó a venderse, consiguiendo miles de jugadores en poco tiempo. Durante esta etapa se añadieron elementos importantes como la <i>redstone, las vagonetas, las mazmorras y el Nether</i>. El éxito del proyecto llevó a <i>Persson</i> a fundar el estudio Mojang junto a <i>Jakob Porsér y Carl Manneh</i>. Finalmente, el 20 de diciembre de 2010 comenzó la fase beta, que incorporó novedades como el <i>clima, las camas y los lobos</i>, preparando el camino para el lanzamiento oficial del juego.
-        </p>
-        </section>
+            <h2>Historia de Minecraft</h2>
 
-        <section>
-        <h3>Lanzamiento oficial (2011)</h3>
-        <p>
-            Minecraft se lanzó oficialmente el 18 de noviembre de 2011. Tras el lanzamiento,
-            <i>Notch</i> dejó la dirección del desarrollo en manos de <i>Jens "Jeb" Bergensten</i>, que desde
-            entonces es el diseñador principal del juego.
-        </p>
-        </section>
+            <p>
+                Minecraft es un videojuego de mundo abierto de construcción, exploración y supervivencia de tipo sandbox
+                creado por el programador
+                sueco Markus "Notch" Persson. Hoy es el segundo videojuego más vendido de la historia, tan solo por
+                detrás de Tetris, con más de 300 millones de copias vendidas.
+            </p>
 
-        <section>
-        <h3>Expansión a otras plataformas</h3>
-        <p>
-            Después del lanzamiento, el juego llegó a móviles y consolas. En 2017 se unificaron
-            las versiones no Java en la <strong>Bedrock Edition</strong>, que permite jugar
-            entre distintas plataformas.
-        </p>
-        </section>
 
-        <section>
-        <h3>La compra por Microsoft (2014)</h3>
-        <p>
-            En septiembre de 2014 Microsoft anunció la compra de Mojang por 2.500 millones de
-            dólares. <i>Persson</i> se apartó entonces del desarrollo del juego.
-        </p>
-        </section>
+            <section class="seccion">
+                <h3>Orígenes y desarrollo inicial (2009-2010)</h3>
+                <p><strong>Minecraft</strong> nació en 2009 de la mano de <i>Markus Persson</i>, más conocido como
+                    <i>«Notch»</i> un programador sueco que se inspiró en videojuegos como <strong>Infiniminer, Dwarf
+                    Fortress y Dungeon Keeper</strong>. El proyecto recibió inicialmente los nombres de<strong>"Cave
+                    Game" y "Minecraft: Order of the Stone"</strong>, hasta quedarse finalmente con<strong>Minecraft</strong>. El 17 de mayo de 2009 publicó su primera versión pública, escrita en
+                    Java y desarrollada en apenas seis días. Esta primera etapa, conocida como "Classic", permitía <i>colocar y
+                    destruir bloques</i> en un mundo pequeño.<br><br> Durante los meses siguientes, el juego fue
+                    incorporando nuevas funciones, como <i>el agua, la lava, la iluminación dinámica y las primeras pruebas
+                    multijugador</i>. El 23 de diciembre de 2009 comenzó la fase "Indev" (In Development), que
+                    introdujo el <i>modo supervivencia</i>, y el 27 de febrero de 2010 llegó "Infdev" (Infinite Development), que
+                    permitió <i>generar mundos infinitos de forma procedural.</i><br><br> El 30 de junio de 2010 <strong>Minecraft</strong> entró en fase alfa y comenzó a venderse, consiguiendo miles de jugadores
+                    en poco tiempo. Durante esta etapa se añadieron elementos importantes como la <i>redstone, las
+                    vagonetas, las mazmorras y el Nether</i>. El éxito del proyecto llevó a <i>Persson</i> a fundar el estudio
+                    Mojang junto a <i>Jakob Porsér y Carl Manneh</i>.<br><br> Finalmente, el 20 de diciembre de 2010
+                    comenzó la fase beta, que incorporó novedades como el <i>clima, las camas y los lobos</i>, preparando el camino para
+                    el lanzamiento oficial del juego.</p>
+            </section>
 
-        <section>
-        <h3>Actualidad</h3>
-        <p>
-            Minecraft sigue recibiendo grandes actualizaciones, como <em>Caves &amp; Cliffs</em>
-            (2021) y <em>The Wild Update</em> (2022). En 2025 se estrenó la película
-            <em>A Minecraft Movie</em>. En 2023 tenía cerca de 140 millones de jugadores activos
-            al mes.
-        </p>
+            <section class="seccion">
+                <h3>Lanzamiento oficial (2011)</h3>
+                <p>
+                    Minecraft se lanzó oficialmente el 18 de noviembre de 2011. Tras el lanzamiento,
+                    <i>Notch</i> dejó la dirección del desarrollo en manos de <i>Jens "Jeb" Bergensten</i>, que desde
+                    entonces es el diseñador principal del juego.
+                </p>
+            </section>
+
+            <section class="seccion">
+                <h3>Expansión a otras plataformas</h3>
+                <p>
+                    Después del lanzamiento, el juego llegó a móviles y consolas. En 2017 se unificaron
+                    las versiones no Java en la <strong>Bedrock Edition</strong>, que permite jugar
+                    entre distintas plataformas.
+                </p>
+            </section>
+
+            <section class="seccion">
+                <h3>La compra por Microsoft (2014)</h3>
+                <p>
+                    En septiembre de 2014 Microsoft anunció la compra de Mojang por 2.500 millones de
+                    dólares. <i>Persson</i> se apartó entonces del desarrollo del juego.
+                </p>
+            </section>
+
+            <section class="seccion">
+                <h3>Actualidad</h3>
+                <p>
+                    Minecraft sigue recibiendo grandes actualizaciones, como <em>Caves &amp; Cliffs</em>
+                    (2021) y <em>The Wild Update</em> (2022). En 2025 se estrenó la película
+                    <em>A Minecraft Movie</em>. En 2023 tenía cerca de 140 millones de jugadores activos
+                    al mes.
+                </p>
+            </section>
         </section>
     </main>
-
-    <footer>
-        <p>Proyecto escolar sobre Minecraft Wiki.</p>
+    <footer id="piePagina">
+        <h2>Creadores.</h2>
+        <ul>
+            <li>Javier Sánchez Martín: javiersanchezmartintorre@gmail.com / jsanchezm156@educarex.es</li><br>
+            <li>Juan José Carrasco Agenjo: jjcarrascoa01@educarex.es</li><br>
+            <li>Miguel Sancho Zazo: msanchoz01@educarex.es</li><br>
+        </ul>
     </footer>
-
 </body>
+
 </html>
-    </body>
-    </html>
