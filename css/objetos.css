@@ -14,7 +14,7 @@ body {
     text-align: justify;
 }
 
-/*Cabecera*/
+/*Indice y cabeza de creeper*/
 .container {
     display: flex;
     overflow: auto;
@@ -25,7 +25,7 @@ body {
 #cabeceraInicio {
     border: 9px solid #00AA00;
     border-radius: 8px;
-    padding: 35px;
+    padding: 15px;
     background-color: #1e1e1e;
 }
 
@@ -76,17 +76,19 @@ ul, li, .minecraft-btn{
     right: 0%;
 }
 
-/*Sección*/
-#infoDescripcion {
+/*Caja Principal (main)*/
+main{
     background-color: rgb(1, 58, 1);
     border: solid black 3px;
     margin: 1.5%;
     padding: 10px;
     border-radius: 40px;
     text-align: justify;
+    color: white;
 }
 
-/*cabeceras de partes*/
+/*Estilos Comunes*/
+/*Cabeceras de partes*/
 h2, h3 {
     text-align: justify;
     padding-left: 20px;
@@ -100,24 +102,49 @@ h3 {
     color: yellow;
 }
 
-/*solo cuadros de texto*/
+/*Solo cuadros de texto*/
 p {
     text-align: justify;
     padding-right: 20px;
     padding-left: 20px;
 }
 
-/*Pie de pagina*/
-footer {
+/*Estilos comunes de cada sección*/
+.seccion{
+    border: 2px solid green;
+    border-radius: 40px;
+    padding-left: 3px;
+    padding-right: 3px;
+    margin-bottom: 10px;
+}
+
+.seccion li::before{
+    content: "➤ ";
+}
+
+.seccion li{
+    padding-right: 18px;
+}
+
+/*Cuadros de imagen*/
+
+.cuadroImagen{
+    display: flex;
+    float: right;
+    border-radius: 10px;
+    border: 3px solid black;
+    margin-right: 18px;
+    margin-left: 10px;
+}
+
+/*Sección de novedades de versión*/
+
+/*Pie de página*/
+footer{
+    text-align: left;
     background-color: rgb(1, 58, 1);
     border: solid black 3px;
     margin: 1.5%;
     padding: 10px;
     border-radius: 40px;
-    display: block;
-}
-
-footer #creadores li {
-    text-decoration: none;
-    text-align: justify;
 }
