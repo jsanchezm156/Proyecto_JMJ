@@ -10,8 +10,8 @@ body {
     font-family: 'Minecraft', monospace;
     box-sizing: border-box;
     background-image: url(../img/fondo.png);
-    color: white;
     text-align: justify;
+    color: white;
 }
 
 /*Indice y cabeza de creeper*/
@@ -84,12 +84,12 @@ main{
     padding: 10px;
     border-radius: 40px;
     text-align: justify;
-    color: white;
+    
 }
 
 /*Estilos Comunes*/
 /*Cabeceras de partes*/
-h2, h3 {
+h2, h3, h4 {
     text-align: justify;
     padding-left: 20px;
 }
@@ -100,6 +100,10 @@ h2 {
 
 h3 {
     color: yellow;
+}
+
+h4 {
+    color:darkcyan;
 }
 
 /*Solo cuadros de texto*/
